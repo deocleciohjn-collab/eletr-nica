@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assistência Técnica Eletrônica</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: #fff;
+    }
+
+    header {
+      background: #020617;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      color: #22c55e;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+
+    .hero {
+      padding: 60px 20px;
+      text-align: center;
+      background: linear-gradient(to right, #020617, #0f172a);
+    }
+
+    .hero h2 {
+      font-size: 2em;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 20px;
+      background: #22c55e;
+      color: #000;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+
+    .section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #020617;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    footer {
+      background: #020617;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Assistência Técnica Eletrônica</h1>
+  <nav>
+    <a href="#servicos">Serviços</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Conserto rápido e confiável</h2>
+  <p>Especialistas em manutenção de eletrônicos em geral</p>
+  <a href="#contato" class="btn">Solicitar Orçamento</a>
+</section>
+
+<section id="servicos" class="section">
+  <h2>Serviços</h2>
+  <div class="services">
+    <div class="card">
+      <h3>TVs</h3>
+      <p>Reparo de TVs LED, LCD e Smart</p>
+    </div>
+    <div class="card">
+      <h3>Celulares</h3>
+      <p>Troca de tela, bateria e software</p>
+    </div>
+    <div class="card">
+      <h3>Computadores</h3>
+      <p>Formatação, upgrades e manutenção</p>
+    </div>
+    <div class="card">
+      <h3>Placas Eletrônicas</h3>
+      <p>Diagnóstico e reparo especializado</p>
+    </div>
+  </div>
+</section>
+
+<section id="sobre" class="section">
+  <h2>Sobre</h2>
+  <p>Atendemos com qualidade e rapidez, oferecendo soluções eficientes para seus equipamentos eletrônicos.</p>
+</section>
+
+<section id="contato" class="section">
+  <h2>Contato</h2>
+  <p>WhatsApp: (99) 99999-9999</p>
+  <p>Email: contato@assistencia.com</p>
+</section>
+
+<footer>
+  <p>© 2026 Assistência Técnica Eletrônica</p>
+</footer>
+
+</body>
+</html>
